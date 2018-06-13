@@ -1,3 +1,4 @@
+### 1. Install MYSQL from remote url  
 > yum -y install mariadb mariadb-server  
 > yum -y install mysql-server  
 > cd /usr/share/mysql  
@@ -6,13 +7,21 @@
 
 * mysql> SET PASSWORD FOR 'root'@'localhost' = PASSWORD('newpass');  
 
+### 2. TO Avoid Table's name case sensitive   
 modify configuration in the following file:  
 /etc/my.cnf  
 ...
-* lower-case-table-name=1  
+* lower_case_table_name=1  
 ...  
 restart mysql  
 * mysqladmin -u xxx -p shutdown   
 after db started , check the variable like following :+1:   
 * mysql>show variables like 'lower%';  
+
+### 3. Export & Import DATABASE  
+To export database:  
+mysqldump -u username -p dbname > filepath;  
+
+To import database:  
+mysql -u username -p dbname < filepath;  
 
