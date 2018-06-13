@@ -1,3 +1,5 @@
 I want to know how to use chmod clearly,that's really puzzles me 
 
 chmod ug+rwx filepath
+
+chmod u+rw filepath  可以指定其他用户具有filepath的读(r)写(w)权限
