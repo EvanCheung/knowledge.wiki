@@ -2,3 +2,6 @@
 > 'yum -y install mysql-server
 'cd /usr/share/mysql
 'mysql_install_db
+
+
+mysql> SET PASSWORD FOR 'root'@'localhost' = PASSWORD('newpass');
