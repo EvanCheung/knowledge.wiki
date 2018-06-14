@@ -4,10 +4,10 @@
 > cd /usr/share/mysql  
 > mysql_install_db  
 
+To change user's password correctly :  
+> mysql> SET PASSWORD FOR 'root'@'localhost' = PASSWORD('newpass');  
 
-* mysql> SET PASSWORD FOR 'root'@'localhost' = PASSWORD('newpass');  
-
-### 2. TO Avoid Table's name case sensitive   
+### 2. To avoid table's name case sensitive   
 modify configuration in the following file:  
 /etc/my.cnf  
 ...
