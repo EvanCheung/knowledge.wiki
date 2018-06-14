@@ -20,8 +20,8 @@ after db started , check the variable like following :+1:
 
 ### 3. Export & Import DATABASE  
 To export database:  
-mysqldump -u username -p dbname > filepath;  
+> mysqldump -u username -p dbname > filepath;  
 
 To import database:  
-mysql -u username -p dbname < filepath;  
+> mysql -u username -p dbname < filepath;  
 
