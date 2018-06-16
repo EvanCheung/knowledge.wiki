@@ -7,5 +7,9 @@
 
 3. 云服务器中的多ip地址，外网不能调用  
 #listeners=PLAINTEXT://:9092  
-advertised.listeners=PLAINTEXT://x.x.x.x:9092  
+> advertised.listeners=PLAINTEXT://x.x.x.x:9092  
+x.x.x.x 表示外网的IP地址
 zookeeper.connect=localhost:2181  
+
+4. kafka具体配置参数说明  
+[kafka配置说明](https://blog.csdn.net/tototuzuoquan/article/details/73430874)  
