@@ -5,3 +5,6 @@ I want to know how to use chmod clearly,that's really puzzles me
 > chmod u+rw filepath  可以指定其他用户具有filepath的读(r)写(w)权限  
 
 > sudo firewall-cmd --zone=public --add-port=80/tcp --permanent   
+  
+查看内存  
+> free 
