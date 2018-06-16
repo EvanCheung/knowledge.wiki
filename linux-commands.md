@@ -7,4 +7,7 @@ I want to know how to use chmod clearly,that's really puzzles me
 > sudo firewall-cmd --zone=public --add-port=80/tcp --permanent   
   
 查看内存  
-> free 
+> free  
+
+查看当前目录的文件大小  
+> ls -lht  
