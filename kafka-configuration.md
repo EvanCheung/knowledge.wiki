@@ -30,3 +30,4 @@ need to understand :
 4. 4 core apis
 Problems on 7.6.2018  
 1)What's the usage of record's key?  
+2)effectively constant with respect to data size  
