@@ -18,3 +18,10 @@ x.x.x.x 表示外网的IP地址
 
 4. kafka具体配置参数说明  
 [kafka配置说明](https://blog.csdn.net/tototuzuoquan/article/details/73430874)  
+
+
+
+
+
+Problems on 7.6.2018  
+1)What's the usage of record's key?  
