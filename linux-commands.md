@@ -15,3 +15,6 @@ I want to know how to use chmod clearly,that's really puzzles me
 
 修改密码  
 > passwd [userlogin]  
+
+查看所有用户  
+> cat /etc/passwd
