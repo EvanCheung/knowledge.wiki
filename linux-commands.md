@@ -13,5 +13,5 @@ I want to know how to use chmod clearly,that's really puzzles me
 > ls -lht  
  df -h  
 
-> 修改密码  
-passwd [userlogin]  
+修改密码  
+> passwd [userlogin]  
