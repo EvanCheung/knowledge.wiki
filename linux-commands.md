@@ -11,4 +11,7 @@ I want to know how to use chmod clearly,that's really puzzles me
 
 查看当前目录的文件大小  
 > ls -lht  
- df -h
+ df -h  
+
+> 修改密码  
+passwd [userlogin]  
