@@ -6,7 +6,7 @@ Welcome to the my Knowledge Center wiki!
 [5. Redis ](https://github.com/EvanCheung/knowledge/wiki/redis)  
 [6. NIO Program ](https://github.com/EvanCheung/knowledge/wiki/NIO-programe)   
 [7. Windows 80 端口占用解决 ](https://github.com/EvanCheung/knowledge/wiki/windows)  
-
+[8. Eureka learning] (https://github.com/EvanCheung/knowledge/wiki/Eureka-learning)  
 
 
 
