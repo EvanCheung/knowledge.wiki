@@ -1,3 +1,3 @@
-git bash
-cd 
-git init
+git bash  
+cd  
+git init  
