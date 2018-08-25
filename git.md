@@ -1,9 +1,12 @@
 > yum -y remove git  
+或者   
+> yum -y remove git-all  
 
-> yum -y install perl cpio autoconf tk zlib-devel libcurl-devel openssl-devel expat-devel gettext-devel perl-ExtUtils-MakeMaker automake gcc  
+> wget https://github.com/git/git/archive/v2.18.0.tar.gz (具体的版本视实际情况而定)  
+   
+> tar -xvf v2.18.0.tar.gz   
 
-> cd /usr/local/src; wget https://github.com/git/git/archive/v2.11.1.tar.gz  
+> cd git2.18.0    
 
-> tar zxf v2.11.1.tar.gz && cd git-2.11.1  
-
-> autoconf && ./configure && make && make install  
+> make configure  
+**_若无autoconf ，则需要 yum -y install autoconf_   
