@@ -20,3 +20,9 @@ $ make configure
 $ ./configure --prefix=/usr  
 $ make all doc info  
 $ sudo make install install-doc install-html install-info  
+
+
+
+其实很简单：  
+yum -y install git-all  
+$ git clone git://git.kernel.org/pub/scm/git/git.git  (这是升级)  
