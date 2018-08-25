@@ -10,7 +10,8 @@
 
 > make configure  
 **_若无autoconf ，则需要 yum -y install autoconf_  
-
+**_若报zlib错，则需要  
+yum -y install zlib-devel_
 
 
 '$ tar -zxf git-2.0.0.tar.gz  
