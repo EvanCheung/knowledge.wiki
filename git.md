@@ -9,4 +9,14 @@
 > cd git2.18.0    
 
 > make configure  
-**_若无autoconf ，则需要 yum -y install autoconf_   
+**_若无autoconf ，则需要 yum -y install autoconf_  
+
+
+
+'$ tar -zxf git-2.0.0.tar.gz  
+
+'$ cd git-2.0.0  
+$ make configure  
+$ ./configure --prefix=/usr  
+$ make all doc info  
+$ sudo make install install-doc install-html install-info  
