@@ -13,7 +13,8 @@
 **_若报zlib错，则需要  
 yum -y install zlib-devel  
 若报asciidoc错，则需要  
-yum -y install asciidoc_
+yum -y install asciidoc  
+yum -y install xmlto_
 
 
 '$ tar -zxf git-2.0.0.tar.gz  
