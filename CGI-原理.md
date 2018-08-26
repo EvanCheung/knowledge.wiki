@@ -1,0 +1,1 @@
+1. [CGI 原理简介](https://www.cnblogs.com/zhchoutai/p/6848103.html)  
