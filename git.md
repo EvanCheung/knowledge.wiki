@@ -14,7 +14,9 @@
 yum -y install zlib-devel  
 若报asciidoc错，则需要  
 yum -y install asciidoc  
-yum -y install xmlto_
+yum -y install xmlto
+yum -y install book2x
+yum install epel-release_
 
 
 '$ tar -zxf git-2.0.0.tar.gz  
