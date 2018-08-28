@@ -26,7 +26,7 @@ $ make configure
 $ ./configure --prefix=/usr  
 $ make all doc info  
 $ sudo make install install-doc install-html install-info  
-
+[dtd error](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=709158)
 
 
 其实很简单：  
