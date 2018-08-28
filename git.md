@@ -26,7 +26,16 @@ $ make configure
 $ ./configure --prefix=/usr  
 $ make all doc info  
 $ sudo make install install-doc install-html install-info  
-[dtd error](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=709158)
+[dtd error](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=709158)  
+
+> `sudo vim ~/.bash_profile`  
+
+> `(in an empty line insert)`  
+> `export XML_CATALOG_FILES=/usr/local/etc/xml/catalog`  
+
+> `save & exit`  
+
+> `. ~/.bash_profile`  
 
 
 其实很简单：  
