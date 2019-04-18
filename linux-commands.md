@@ -17,6 +17,7 @@ I want to know how to use chmod clearly,that's really puzzles me
 > passwd [userlogin]  
 
 查看所有用户  
-> cat /etc/passwd
+> cat /etc/passwd  
+
 查看目录大小  
 df -Th  
