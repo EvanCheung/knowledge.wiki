@@ -25,3 +25,6 @@ To export database:
 To import database:  
 > mysql -u username -p dbname < filepath;  
 
+### 4.MariaDB Installation  
+本地安装：  
+sudo yum localinstall platform-and-version-specific-package-name.rpm  
