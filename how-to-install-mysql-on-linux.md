@@ -28,3 +28,11 @@ To import database:
 ### 4.MariaDB Installation  
 本地安装：  
 sudo yum localinstall platform-and-version-specific-package-name.rpm  
+
+
+
+## MariaDB 从tar包安装  
+1. 解压后需要执行scripts/mysql_install_db  
+2. 启动mysqld或者mysqld_safe  
+3. 使用 mysqladmin -u root password 'xxxx' 给root 用户设置密码   
+
